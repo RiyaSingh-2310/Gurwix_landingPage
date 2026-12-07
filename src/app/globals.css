@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f4ef;
+  --foreground: #101d35;
+  --surface: #ffffff;
+  --surface-soft: #f1eee8;
+  --hero-bg: #faf7f2;
+  --muted-foreground: #5b6b82;
+  --border: #e5e0d7;
+  --border-strong: #cfc8bb;
+  --brand: #0b3d6e;
+  --brand-strong: #082f55;
+  --brand-foreground: #f8fafc;
+  --brand-muted: #e8f1fa;
+  --accent: #ff7a1a;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-brand: var(--brand);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-binance-plex);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-binance-plex), "BinancePlex", "Segoe UI", sans-serif;
+  overflow-x: hidden;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
