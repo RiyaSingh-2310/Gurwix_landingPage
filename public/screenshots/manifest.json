@@ -19,344 +19,301 @@
       "portal": "admin",
       "module": "Dashboard",
       "type": "desktop",
-      "route": "/dashboard",
-      "url": "http://localhost:3001/dashboard"
+      "route": "/dashboard"
     },
     {
       "filename": "admin/students-desktop.png",
       "portal": "admin",
       "module": "Student Management",
       "type": "desktop",
-      "route": "/students",
-      "url": "http://localhost:3001/students"
+      "route": "/students"
     },
     {
       "filename": "admin/staff-desktop.png",
       "portal": "admin",
       "module": "Teacher / Staff Management",
       "type": "desktop",
-      "route": "/staff",
-      "url": "http://localhost:3001/staff"
+      "route": "/staff"
     },
     {
       "filename": "admin/academics-desktop.png",
       "portal": "admin",
       "module": "Classes & Academic Setup",
       "type": "desktop",
-      "route": "/academics",
-      "url": "http://localhost:3001/academics"
+      "route": "/academics"
     },
     {
       "filename": "admin/attendance-desktop.png",
       "portal": "admin",
       "module": "Attendance Management",
       "type": "desktop",
-      "route": "/attendance",
-      "url": "http://localhost:3001/attendance"
+      "route": "/attendance"
     },
     {
       "filename": "admin/fees-desktop.png",
       "portal": "admin",
       "module": "Fee Setup",
       "type": "desktop",
-      "route": "/fees",
-      "url": "http://localhost:3001/fees"
+      "route": "/fees"
     },
     {
       "filename": "admin/fee-records-desktop.png",
       "portal": "admin",
       "module": "Fee Records",
       "type": "desktop",
-      "route": "/fees/records",
-      "url": "http://localhost:3001/fees/records"
+      "route": "/fees/records"
     },
     {
       "filename": "admin/exams-desktop.png",
       "portal": "admin",
       "module": "Examinations & Results",
       "type": "desktop",
-      "route": "/performance",
-      "url": "http://localhost:3001/performance"
+      "route": "/performance"
     },
     {
       "filename": "admin/communication-desktop.png",
       "portal": "admin",
       "module": "Communication",
       "type": "desktop",
-      "route": "/communication",
-      "url": "http://localhost:3001/communication"
+      "route": "/communication"
     },
     {
       "filename": "admin/timetable-desktop.png",
       "portal": "admin",
       "module": "Timetable",
       "type": "desktop",
-      "route": "/timetable",
-      "url": "http://localhost:3001/timetable"
+      "route": "/timetable"
     },
     {
       "filename": "admin/reports-desktop.png",
       "portal": "admin",
       "module": "Reports & Analytics",
       "type": "desktop",
-      "route": "/reports",
-      "url": "http://localhost:3001/reports"
+      "route": "/reports"
     },
     {
       "filename": "admin/managers-desktop.png",
       "portal": "admin",
       "module": "User & Role Management",
       "type": "desktop",
-      "route": "/managers",
-      "url": "http://localhost:3001/managers"
+      "route": "/managers"
     },
     {
       "filename": "admin/dashboard-mobile.png",
       "portal": "admin",
       "module": "Dashboard",
       "type": "mobile",
-      "route": "/dashboard",
-      "url": "http://localhost:3001/dashboard"
+      "route": "/dashboard"
     },
     {
       "filename": "admin/students-mobile.png",
       "portal": "admin",
       "module": "Student Management",
       "type": "mobile",
-      "route": "/students",
-      "url": "http://localhost:3001/students"
+      "route": "/students"
     },
     {
       "filename": "admin/staff-mobile.png",
       "portal": "admin",
       "module": "Teacher / Staff Management",
       "type": "mobile",
-      "route": "/staff",
-      "url": "http://localhost:3001/staff"
+      "route": "/staff"
     },
     {
       "filename": "teacher/dashboard-desktop.png",
       "portal": "teacher",
       "module": "Teacher Dashboard",
       "type": "desktop",
-      "route": "/app",
-      "url": "http://localhost:3002/app"
+      "route": "/app"
     },
     {
       "filename": "teacher/attendance-desktop.png",
       "portal": "teacher",
       "module": "Student Attendance",
       "type": "desktop",
-      "route": "/app/attendance",
-      "url": "http://localhost:3002/app/attendance"
+      "route": "/app/attendance"
     },
     {
       "filename": "teacher/classes-desktop.png",
       "portal": "teacher",
       "module": "Classes & Subjects",
       "type": "desktop",
-      "route": "/app/classes",
-      "url": "http://localhost:3002/app/classes"
+      "route": "/app/classes"
     },
     {
       "filename": "teacher/timetable-desktop.png",
       "portal": "teacher",
       "module": "Timetable",
       "type": "desktop",
-      "route": "/app/timetable",
-      "url": "http://localhost:3002/app/timetable"
+      "route": "/app/timetable"
     },
     {
       "filename": "teacher/homework-desktop.png",
       "portal": "teacher",
       "module": "Homework & Assignments",
       "type": "desktop",
-      "route": "/app/homework",
-      "url": "http://localhost:3002/app/homework"
+      "route": "/app/homework"
     },
     {
       "filename": "teacher/exams-desktop.png",
       "portal": "teacher",
       "module": "Exams & Marks",
       "type": "desktop",
-      "route": "/app/exams",
-      "url": "http://localhost:3002/app/exams"
+      "route": "/app/exams"
     },
     {
       "filename": "teacher/performance-desktop.png",
       "portal": "teacher",
       "module": "Student Performance",
       "type": "desktop",
-      "route": "/app/performance",
-      "url": "http://localhost:3002/app/performance"
+      "route": "/app/performance"
     },
     {
       "filename": "teacher/lessons-desktop.png",
       "portal": "teacher",
       "module": "Lesson Planning",
       "type": "desktop",
-      "route": "/app/curriculum/lessons",
-      "url": "http://localhost:3002/app/curriculum/lessons"
+      "route": "/app/curriculum/lessons"
     },
     {
       "filename": "teacher/curriculum-desktop.png",
       "portal": "teacher",
       "module": "Study Materials / Syllabus",
       "type": "desktop",
-      "route": "/app/curriculum",
-      "url": "http://localhost:3002/app/curriculum"
+      "route": "/app/curriculum"
     },
     {
       "filename": "teacher/communication-desktop.png",
       "portal": "teacher",
       "module": "Communication",
       "type": "desktop",
-      "route": "/app/communication",
-      "url": "http://localhost:3002/app/communication"
+      "route": "/app/communication"
     },
     {
       "filename": "teacher/leave-desktop.png",
       "portal": "teacher",
       "module": "Leave Management",
       "type": "desktop",
-      "route": "/app/leave",
-      "url": "http://localhost:3002/app/leave"
+      "route": "/app/leave"
     },
     {
       "filename": "teacher/my-attendance-desktop.png",
       "portal": "teacher",
       "module": "Teacher Attendance",
       "type": "desktop",
-      "route": "/app/my-attendance",
-      "url": "http://localhost:3002/app/my-attendance"
+      "route": "/app/my-attendance"
     },
     {
       "filename": "teacher/dashboard-mobile.png",
       "portal": "teacher",
       "module": "Teacher Dashboard",
       "type": "mobile",
-      "route": "/app",
-      "url": "http://localhost:3002/app"
+      "route": "/app"
     },
     {
       "filename": "teacher/attendance-mobile.png",
       "portal": "teacher",
       "module": "Student Attendance",
       "type": "mobile",
-      "route": "/app/attendance",
-      "url": "http://localhost:3002/app/attendance"
+      "route": "/app/attendance"
     },
     {
       "filename": "teacher/classes-mobile.png",
       "portal": "teacher",
       "module": "Classes & Subjects",
       "type": "mobile",
-      "route": "/app/classes",
-      "url": "http://localhost:3002/app/classes"
+      "route": "/app/classes"
     },
     {
       "filename": "parent/dashboard-desktop.png",
       "portal": "parent",
       "module": "Parent Dashboard",
       "type": "desktop",
-      "route": "/app",
-      "url": "http://localhost:3000/app"
+      "route": "/app"
     },
     {
       "filename": "parent/children-desktop.png",
       "portal": "parent",
       "module": "Student Profile",
       "type": "desktop",
-      "route": "/app/children",
-      "url": "http://localhost:3000/app/children"
+      "route": "/app/children"
     },
     {
       "filename": "parent/attendance-desktop.png",
       "portal": "parent",
       "module": "Attendance",
       "type": "desktop",
-      "route": "/app/attendance",
-      "url": "http://localhost:3000/app/attendance"
+      "route": "/app/attendance"
     },
     {
       "filename": "parent/timetable-desktop.png",
       "portal": "parent",
       "module": "Timetable",
       "type": "desktop",
-      "route": "/app/timetable",
-      "url": "http://localhost:3000/app/timetable"
+      "route": "/app/timetable"
     },
     {
       "filename": "parent/assignments-desktop.png",
       "portal": "parent",
       "module": "Homework & Assignments",
       "type": "desktop",
-      "route": "/app/assignments",
-      "url": "http://localhost:3000/app/assignments"
+      "route": "/app/assignments"
     },
     {
       "filename": "parent/fees-desktop.png",
       "portal": "parent",
       "module": "Fees & Payments",
       "type": "desktop",
-      "route": "/app/fees",
-      "url": "http://localhost:3000/app/fees"
+      "route": "/app/fees"
     },
     {
       "filename": "parent/events-desktop.png",
       "portal": "parent",
       "module": "Announcements / Events",
       "type": "desktop",
-      "route": "/app/events",
-      "url": "http://localhost:3000/app/events"
+      "route": "/app/events"
     },
     {
       "filename": "parent/communication-desktop.png",
       "portal": "parent",
       "module": "Communication",
       "type": "desktop",
-      "route": "/app/communication",
-      "url": "http://localhost:3000/app/communication"
+      "route": "/app/communication"
     },
     {
       "filename": "parent/gallery-desktop.png",
       "portal": "parent",
       "module": "Gallery",
       "type": "desktop",
-      "route": "/app/gallery",
-      "url": "http://localhost:3000/app/gallery"
+      "route": "/app/gallery"
     },
     {
       "filename": "parent/profile-desktop.png",
       "portal": "parent",
       "module": "Parent Profile",
       "type": "desktop",
-      "route": "/app/profile",
-      "url": "http://localhost:3000/app/profile"
+      "route": "/app/profile"
     },
     {
       "filename": "parent/dashboard-mobile.png",
       "portal": "parent",
       "module": "Parent Dashboard",
       "type": "mobile",
-      "route": "/app",
-      "url": "http://localhost:3000/app"
+      "route": "/app"
     },
     {
       "filename": "parent/children-mobile.png",
       "portal": "parent",
       "module": "Student Profile",
       "type": "mobile",
-      "route": "/app/children",
-      "url": "http://localhost:3000/app/children"
+      "route": "/app/children"
     },
     {
       "filename": "parent/attendance-mobile.png",
       "portal": "parent",
       "module": "Attendance",
       "type": "mobile",
-      "route": "/app/attendance",
-      "url": "http://localhost:3000/app/attendance"
+      "route": "/app/attendance"
     }
   ]
 }

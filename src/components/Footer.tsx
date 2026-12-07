@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export default function Footer() {
   return (
@@ -20,6 +21,23 @@ export default function Footer() {
           <p className="text-sm text-[var(--muted-foreground)]">
             Smarter School Management System.
           </p>
+          <nav
+            aria-label="Footer"
+            className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1"
+          >
+            <Link
+              href="/contact/"
+              className="text-sm font-medium text-[var(--foreground)] transition hover:text-[var(--brand)]"
+            >
+              Contact Us
+            </Link>
+            <Link
+              href="/privacy/"
+              className="text-sm font-medium text-[var(--foreground)] transition hover:text-[var(--brand)]"
+            >
+              Privacy Policy
+            </Link>
+          </nav>
         </div>
         <p className="text-sm text-[var(--muted-foreground)]">
           © 2026 Gurwix. All rights reserved.

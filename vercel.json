@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "trailingSlash": true,
+  "rewrites": [
+    {
+      "source": "/((?!_next/|screenshots/|logo/|contact/|privacy/|.*\\..*).*)",
+      "destination": "/"
+    }
+  ]
+}

@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Gurwix Landing
 
-## Getting Started
+Public marketing website for **Gurwix School Management System**.
 
-First, run the development server:
+This is a Next.js App Router site that statically exports to HTML/CSS/JS. There is no login, signup, or portal authentication on this site.
+
+## Scripts
+
+| Command | Purpose |
+| --- | --- |
+| `npm run dev` | Local development server |
+| `npm run build` | Production static export to `out/` |
+| `npm run start` | Serve the `out/` folder locally |
+| `npm run lint` | ESLint |
+| `npm run typecheck` | TypeScript check |
+
+## Local development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+Build output directory: **`out/`**
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Connect the GitHub repo and deploy. `vercel.json` provides SPA-style rewrites for unknown paths while keeping static assets intact.
 
-## Deploy on Vercel
+### Static hosting / cPanel / Apache
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Run `npm run build`
+2. Upload the contents of `out/` to your web root
+3. Ensure `.htaccess` is present (copied from `public/.htaccess` into `out/`) so unknown paths fall back to `index.html`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Environment
+
+This marketing site does not require runtime API environment variables. Screenshot capture tooling under `scripts/` is optional and development-only.
+
+## Project structure
+
+```text
+src/app          # App Router pages and global styles
+src/components   # Landing page sections
+src/data         # Content + screenshot catalog
+public/logo      # Brand logo
+public/screenshots
+scripts          # Optional portal screenshot capture tooling
+```
