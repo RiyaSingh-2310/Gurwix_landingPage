@@ -20,6 +20,9 @@ export default function Footer() {
           <p className="text-sm font-medium text-[var(--foreground)]">
             Smarter Institutions, Brighter Futures.
           </p>
+          <p className="text-sm text-[var(--muted)]">
+            Gurwix is a product of RgotTech Pvt. Ltd.
+          </p>
           <nav aria-label="Footer" className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1">
             <Link href="/contact/" className="text-sm font-medium text-[var(--foreground)] transition hover:text-[var(--brand)]">
               Contact Us
