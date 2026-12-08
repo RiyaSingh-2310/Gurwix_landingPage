@@ -1,80 +1,122 @@
-import { BrowserFrame } from "@/components/ui/BrowserFrame";
-import { Reveal } from "@/components/ui/Reveal";
-import { portals } from "@/data/content";
-import { heroScreenshots } from "@/data/screenshots";
+"use client";
 
-const shotMap = {
+import Image from "next/image";
+import { motion, useReducedMotion } from "framer-motion";
+
+import { BrowserFrame } from "@/components/ui/BrowserFrame";
+import { PhoneFrame } from "@/components/ui/PhoneFrame";
+import { Reveal } from "@/components/ui/Reveal";
+import { SectionHeading } from "@/components/ui/SectionHeading";
+import { portals } from "@/data/content";
+import {
+  heroScreenshots,
+  screenshotsByPortal,
+  type PortalId,
+} from "@/data/screenshots";
+
+const primaryShot = {
   admin: heroScreenshots.web,
   teacher: heroScreenshots.teacher,
   parent: heroScreenshots.parent,
 } as const;
 
+const mobileShot: Record<PortalId, ReturnType<typeof screenshotsByPortal>[number] | undefined> = {
+  admin: screenshotsByPortal("admin").find((s) => s.device === "mobile"),
+  teacher: screenshotsByPortal("teacher").find((s) => s.device === "mobile"),
+  parent: screenshotsByPortal("parent").find((s) => s.device === "mobile"),
+};
+
+const toneGlow = {
+  navy: "bg-[radial-gradient(circle_at_30%_20%,rgba(11,61,110,0.16),transparent_62%)]",
+  sky: "bg-[radial-gradient(circle_at_70%_30%,rgba(19,80,138,0.14),transparent_62%)]",
+  sand: "bg-[radial-gradient(circle_at_40%_40%,rgba(239,90,33,0.14),transparent_62%)]",
+} as const;
+
 export default function PortalEcosystem() {
+  const reduce = useReducedMotion();
+
   return (
-    <section
-      id="portal-ecosystem"
-      className="scroll-mt-24 bg-[var(--surface)] py-16 sm:py-20 lg:py-24"
-    >
-      <div className="mx-auto w-full max-w-6xl px-5 sm:px-8 lg:px-10">
-        <Reveal className="mx-auto mb-14 max-w-3xl text-center">
-          <p className="text-[0.72rem] font-semibold tracking-[0.16em] text-[var(--accent)] uppercase">
-            Connected ecosystem
-          </p>
-          <h2 className="mt-3 text-[1.75rem] font-semibold tracking-tight text-[var(--foreground)] sm:text-[2.2rem]">
-            Three Portals. One Connected School Ecosystem.
-          </h2>
-          <p className="mt-4 text-base text-[var(--muted-foreground)] sm:text-lg">
-            Each portal is purpose-built, while sharing the same school data and
-            operational backbone.
-          </p>
+    <section id="portal-ecosystem" className="pad-section scroll-mt-24 bg-[var(--surface)]">
+      <div className="shell">
+        <Reveal>
+          <SectionHeading
+            eyebrow="Portals"
+            title="Three portals. One connected school ecosystem."
+            description="Each experience is purpose-built for its role, while sharing the same school data and operational backbone."
+          />
         </Reveal>
 
-        <div className="space-y-16 lg:space-y-24">
+        <div className="mt-16 space-y-24 lg:space-y-32">
           {portals.map((portal, index) => {
             const reverse = index % 2 === 1;
+            const secondary = screenshotsByPortal(portal.id).find(
+              (s) => s.device === "web" && s.id !== primaryShot[portal.id].id,
+            );
+            const phone = mobileShot[portal.id];
+
             return (
               <Reveal key={portal.id}>
                 <article
-                  className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-14 ${
+                  className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16 ${
                     reverse ? "lg:[&>*:first-child]:order-2" : ""
                   }`}
                 >
                   <div>
-                    <p className="text-[0.72rem] font-semibold tracking-[0.16em] text-[var(--accent)] uppercase">
-                      {portal.eyebrow}
-                    </p>
-                    <h3 className="mt-3 text-[1.45rem] font-semibold tracking-tight text-[var(--foreground)] sm:text-[1.75rem]">
+                    <p className="eyebrow">{portal.eyebrow}</p>
+                    <h3 className="display mt-4 text-[1.55rem] sm:text-[1.95rem]">
                       {portal.heading}
                     </h3>
-                    <p className="mt-3 text-base leading-relaxed text-[var(--muted-foreground)]">
-                      {portal.summary}
-                    </p>
-                    <ul className="mt-6 grid gap-2 sm:grid-cols-2">
+                    <p className="lede mt-4 text-base">{portal.summary}</p>
+                    <ul className="mt-8 grid gap-2.5 sm:grid-cols-2">
                       {portal.capabilities.map((item) => (
-                        <li
-                          key={item}
-                          className="flex items-start gap-2 text-sm text-[var(--foreground)]"
-                        >
-                          <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--brand)]" />
+                        <li key={item} className="flex items-start gap-2.5 text-sm text-[var(--foreground)]">
+                          <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent)]" />
                           <span>{item}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
-                  <div className="relative">
-                    <div
-                      aria-hidden
-                      className={`absolute -inset-4 rounded-[1.75rem] opacity-70 ${
-                        portal.accent === "navy"
-                          ? "bg-[radial-gradient(circle_at_30%_20%,rgba(11,61,110,0.12),transparent_60%)]"
-                          : portal.accent === "sky"
-                            ? "bg-[radial-gradient(circle_at_70%_30%,rgba(43,127,255,0.12),transparent_60%)]"
-                            : "bg-[radial-gradient(circle_at_40%_40%,rgba(255,122,26,0.1),transparent_60%)]"
-                      }`}
-                    />
-                    <BrowserFrame shot={shotMap[portal.id]} className="relative" />
-                    <p className="mt-3 text-center text-xs font-medium tracking-wide text-[var(--muted-foreground)]">
-                      {portal.name} · live product screenshot
+
+                  <div className="relative overflow-visible px-1 pb-12 sm:px-2">
+                    <div aria-hidden className={`absolute -inset-5 rounded-[2rem] opacity-90 ${toneGlow[portal.tone]}`} />
+                    <motion.div
+                      className="relative"
+                      whileHover={reduce ? undefined : { scale: 1.01 }}
+                      transition={{ duration: 0.35 }}
+                    >
+                      <BrowserFrame shot={primaryShot[portal.id]} />
+                      {secondary ? (
+                        <div
+                          className={`absolute -bottom-8 w-[48%] max-w-[15rem] ${
+                            reverse ? "-left-2 sm:-left-5" : "-right-2 sm:-right-5"
+                          }`}
+                        >
+                          <div className="overflow-hidden rounded-xl border border-[var(--border)] bg-white shadow-[var(--shadow-md)]">
+                            <div className="relative aspect-[16/10]">
+                              <Image
+                                src={secondary.src}
+                                alt={secondary.alt}
+                                width={secondary.width}
+                                height={secondary.height}
+                                className="h-full w-full object-cover object-top"
+                                sizes="240px"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      ) : null}
+                      {phone ? (
+                        <div
+                          className={`absolute top-[18%] hidden w-[30%] max-w-[8.5rem] sm:block ${
+                            reverse ? "right-0 translate-x-1/4" : "left-0 -translate-x-1/4"
+                          }`}
+                        >
+                          <PhoneFrame shot={phone} />
+                        </div>
+                      ) : null}
+                    </motion.div>
+                    <p className="relative mt-6 text-center text-xs font-medium tracking-wide text-[var(--muted)]">
+                      {portal.name} · captured from the live product
                     </p>
                   </div>
                 </article>

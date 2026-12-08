@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "npx --yes serve@14 out -l 4173 --single",
+    "start": "npx --yes serve@14 out -l 4173",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit"
   },

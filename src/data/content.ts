@@ -1,35 +1,23 @@
 export const product = {
   name: "Gurwix",
   label: "School Management System",
-  tagline: "Smarter School Management System.",
+  tagline: "Smarter Institutions, Brighter Futures.",
   description:
     "Gurwix brings school administrators, teachers and parents together through one intelligent School Management System.",
 } as const;
 
-export const introBenefits = [
+export const introPillars = [
   {
-    title: "Centralized school operations",
-    body: "Run day-to-day administration from one school workspace with shared academic context.",
+    title: "One operational backbone",
+    body: "Administration, academics, and family communication share the same school data — so nothing lives in a silo.",
   },
   {
-    title: "Academic management",
-    body: "Organize classes, sections, subjects, timetable, exams and results in connected workflows.",
+    title: "Role-perfect experiences",
+    body: "Admin, Teacher, and Parent portals surface only what each role needs, without cluttering the workday.",
   },
   {
-    title: "Stakeholder communication",
-    body: "Keep administrators, teachers and parents aligned through announcements, messages and updates.",
-  },
-  {
-    title: "Student information",
-    body: "Maintain student records, profiles and linked parent relationships in one place.",
-  },
-  {
-    title: "Attendance tracking",
-    body: "Mark and review student attendance across admin and teacher workflows, with parent visibility.",
-  },
-  {
-    title: "Fees and reporting",
-    body: "Manage fee setup and collections while giving parents clear dues and payment visibility.",
+    title: "Verified product modules",
+    body: "Every capability shown here maps to live portal navigation — not a wishlist of imagined features.",
   },
 ] as const;
 
@@ -37,10 +25,10 @@ export const portals = [
   {
     id: "admin" as const,
     name: "Admin Portal",
-    eyebrow: "Central administration",
-    heading: "Run the school from one command center.",
+    eyebrow: "School leadership",
+    heading: "Command the institution from one calm workspace.",
     summary:
-      "The Admin Portal is the operational hub for school leadership — from academics and staff to fees, attendance and communication.",
+      "Configure academics, manage people, run fees, and keep the school informed — all from the Admin Portal.",
     capabilities: [
       "Dashboard and school overview",
       "Student and staff management",
@@ -53,15 +41,15 @@ export const portals = [
       "Timetable and reporting",
       "School configuration",
     ],
-    accent: "navy",
+    tone: "navy" as const,
   },
   {
     id: "teacher" as const,
     name: "Teachers Portal",
-    eyebrow: "Teaching workspace",
-    heading: "Empower teachers to focus on what matters most.",
+    eyebrow: "Classroom workflows",
+    heading: "Give teachers a focused academic workspace.",
     summary:
-      "Teachers get a focused workspace for classes, attendance, homework, exams, leave and day-to-day academic responsibilities.",
+      "Attendance, homework, exams, lessons, and communication stay organized so teachers can focus on teaching.",
     capabilities: [
       "Teacher dashboard",
       "Assigned classes and students",
@@ -74,15 +62,15 @@ export const portals = [
       "Leave management",
       "Teacher attendance and notifications",
     ],
-    accent: "sky",
+    tone: "sky" as const,
   },
   {
     id: "parent" as const,
     name: "Parent Portal",
-    eyebrow: "Family connection",
-    heading: "Keep parents connected to their child’s education.",
+    eyebrow: "Family visibility",
+    heading: "Keep every parent connected to school life.",
     summary:
-      "Parents stay informed about attendance, timetable, assignments, fees, events and school communication — for every linked child.",
+      "Parents follow attendance, timetable, assignments, fees, and school updates for every linked child.",
     capabilities: [
       "Parent dashboard",
       "Student profiles and child switching",
@@ -94,7 +82,7 @@ export const portals = [
       "Communication and leave requests",
       "Account profile and settings",
     ],
-    accent: "sand",
+    tone: "sand" as const,
   },
 ] as const;
 
@@ -158,5 +146,81 @@ export const moduleCategories = [
       "Reports and Analytics",
       "Login Activity",
     ],
+  },
+] as const;
+
+export const workflowSteps = [
+  {
+    step: "01",
+    title: "Administration sets the foundation",
+    body: "School leaders configure academics, staff, fees, attendance rules, and communication from the Admin Portal.",
+  },
+  {
+    step: "02",
+    title: "Teachers run the academic day",
+    body: "Teachers mark attendance, publish homework, manage exams, and stay on top of class responsibilities.",
+  },
+  {
+    step: "03",
+    title: "Parents stay informed",
+    body: "Parents see progress signals, fees, timetable, and school updates for their children in real time.",
+  },
+] as const;
+
+export const benefits = [
+  {
+    title: "Centralized school operations",
+    body: "One platform for academic, administrative, and family-facing school work.",
+  },
+  {
+    title: "Connected ecosystem",
+    body: "Admin, Teacher, and Parent portals share the same school data model and workflows.",
+  },
+  {
+    title: "Clear role-based access",
+    body: "Each portal surfaces only what that role needs — without cluttering the experience.",
+  },
+  {
+    title: "Organized academic workflows",
+    body: "Attendance, homework, exams, and timetable stay structured across the school day.",
+  },
+  {
+    title: "Better communication",
+    body: "Announcements, messages, and leave requests keep stakeholders aligned.",
+  },
+  {
+    title: "Responsive portal experience",
+    body: "Built for desktop-first work with mobile-ready layouts for on-the-go access.",
+  },
+] as const;
+
+export const faqs = [
+  {
+    q: "What is Gurwix School Management System?",
+    a: "Gurwix is an integrated School Management System that connects administrators, teachers, and parents through dedicated portals on one platform.",
+  },
+  {
+    q: "Which portals are available?",
+    a: "Three connected experiences: Admin Portal for school operations, Teachers Portal for academic workflows, and Parent Portal for family visibility.",
+  },
+  {
+    q: "What can administrators manage?",
+    a: "Administrators can manage students, staff, academics, attendance, fees, exams, timetable, communication, managers/permissions, reports, and school settings.",
+  },
+  {
+    q: "What can teachers access?",
+    a: "Teachers can access their dashboard, classes, attendance, timetable, homework, exams, performance, curriculum/lesson planning, leave, communication, and notifications.",
+  },
+  {
+    q: "What information can parents view?",
+    a: "Parents can view attendance, timetable, assignments, fees, news and events, gallery, communication/leave, and linked student profiles.",
+  },
+  {
+    q: "Is Gurwix responsive on mobile?",
+    a: "Yes. The portals use responsive layouts so key workflows remain usable on phones and tablets, in addition to the desktop experience.",
+  },
+  {
+    q: "Does Gurwix support academic and administrative workflows?",
+    a: "Yes. Academic modules such as attendance, homework, exams, and timetable sit alongside administrative modules like fees, staff, admissions, and reporting.",
   },
 ] as const;
